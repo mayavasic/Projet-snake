@@ -1,0 +1,14 @@
+# ninja log v7
+36	4708	8191685787247138	CMakeFiles/snake.dir/src/main.cpp.obj	94a09bd127c1617a
+4708	5128	8191685833928130	snake.exe	88bcb36026854218
+10	4675	8191695529364950	build.ninja	a75ff3c284b63011
+10	4675	8191695529054627	C:/Users/Maya/Desktop/C++/snake/build/cmake_install.cmake	a75ff3c284b63011
+10	4675	8191695529164634	C:/Users/Maya/Desktop/C++/snake/build/_deps/terminal_ctrl-build/cmake_install.cmake	a75ff3c284b63011
+12	2799	8183695568740898	CMakeFiles/snake.dir/src/plateau.cpp.obj	b9820ddc53d08eef
+64	996	8191685787502084	CMakeFiles/snake.dir/src/Board.cpp.obj	57632630a0d833ed
+90	1064	8191685787773074	CMakeFiles/snake.dir/src/Snake.cpp.obj	ae0bb75346df7b1e
+115	998	8191685788033095	CMakeFiles/snake.dir/src/Game.cpp.obj	e0b110d4b650c5a0
+174	3376	8191685788613438	CMakeFiles/snake.dir/src/Menu.cpp.obj	ce5b4558307f9863
+143	3518	8191685788293262	CMakeFiles/snake.dir/src/Render.cpp.obj	a5f2ecf48a2912ab
+13	4217	8191695561019235	CMakeFiles/snake.dir/src/main.cpp.obj	94a09bd127c1617a
+4219	4767	8191695603119230	snake.exe	88bcb36026854218
