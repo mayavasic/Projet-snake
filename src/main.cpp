@@ -74,7 +74,7 @@ int main()
 
             update(game);
             draw(game);
-            std::this_thread::sleep_for(std::chrono::milliseconds(150));//vitesse en fonction taille plateau
+            
         }
 
         if (game.game_over)
@@ -96,5 +96,5 @@ int main()
     terminal_ctrl::clear_screen();
 }
 
-// perso je préfère lancer comme ça : "start snake.exe" pour que ça ouvre une nouvelle fenêtre 
+// perso je préfère lancer le jeu comme ça : "start snake.exe" pour que ça ouvre une nouvelle fenêtre 
 // sinon ça reste dans la console et c'est pas très joli surtout si la taille du plateau est plus grande que la hauteur de la console

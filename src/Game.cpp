@@ -3,7 +3,6 @@
 
 
 
-
 Game::Game(int width, int height)
     : board {width, height}, snake {init_snake({width / 2, height / 2}, 3)}
 {
@@ -44,7 +43,7 @@ void update(Game& game)
         game.snake.score += 1;
         std::size_t const free_cells {static_cast<std::size_t>((game.board.width - 2) * (game.board.height - 2))};
         if (game.snake.body.size() >= free_cells)
-        {// Si serpent = aussi grand que le plateau = fin car plu sde place
+        {// Si serpent = aussi grand que le plateau = fin car plus de place
     
             game.game_over = true;}
         else

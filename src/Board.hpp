@@ -9,5 +9,5 @@ struct Board
     std::vector<bool> walls {};
 
     Board(int board_width, int board_height);
-    bool is_wall(Position const& position) const;//true si case=mur
+    bool is_wall(Position const& position) const;//true si case =mur
 };
