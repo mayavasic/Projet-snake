@@ -2,7 +2,6 @@
 
 
 
-
 struct BoardSize
 {
     int width {0};
