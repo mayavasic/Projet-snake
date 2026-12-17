@@ -1,4 +1,4 @@
 #pragma once
 #include "Game.hpp"
 
-void draw(game);
+void draw(Game const& game);
