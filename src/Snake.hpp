@@ -11,7 +11,7 @@ enum class Direction
 
 struct Snake
 {
-    std::vector<Position> body {0};
+    std::vector<Position> body {};
     Direction direction {Direction::Right};
     int score {0};
 };
