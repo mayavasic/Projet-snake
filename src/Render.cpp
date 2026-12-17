@@ -35,5 +35,5 @@ void draw(Game const& game)
         }
         std::cout << '\n';
     }
-    std::cout << "Score : " << game.snake.score << "  (fleches ou ZQSD, Echap pour quitter)" << std::endl;
+    std::cout << "Score : " << game.snake.score << "  (Echap pour quitter)" << std::endl;
 }

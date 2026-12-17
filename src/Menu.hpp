@@ -8,3 +8,10 @@ struct BoardSize
     int height {0};
 };
 bool choose_board_size(BoardSize& size);//dessine le tableau avec taille choisie 
+
+enum class Controls
+{
+    Arrows,
+    Zqsd,
+    Wasd,//qwerty
+};
