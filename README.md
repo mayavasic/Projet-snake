@@ -3,8 +3,8 @@
 
 ## Lancement du jeu 
 
-Personnellement je préfère lancer le jeu avec "start snake.exe" pour que ça ouvre une nouvelle fenêtre 
-plutôt que de rester dans la console car ce n'est pas teès agtéable surtout si la taille du plateau est plus grande que la hauteur de la console
+Personnellement je préfère lancer le jeu avec "start snake.exe" après avoir build pour que ça ouvre une nouvelle fenêtre 
+plutôt que de rester dans la console car ce n'est pas très agtéable surtout si la taille du plateau est plus grande que la hauteur de la console
 ## Commandes
 
 Il y a le choix entre les flèches, ZQSD pour les personnes qui sont en AZERTY et WASD pour celles qui sont en QWERTY.
@@ -13,7 +13,7 @@ Le choix des commandes se fait juste après celui de la taille du tableau avant 
 
 ## Organisation
 
-Pour ne pas avoir à gérer de gros fichiers compliqué à modifier, j'ai diviser au maximum pour que ça soit plus pro et que si quelqu'un doit repasser sur mon travail ça soit plus facile. 
+Pour ne pas avoir à gérer de gros fichiers compliqué à modifier, j'ai diviser au maximum pour que ça soit plus pro et que si quelqu'un doit continuer sur mon travail ça soit plus facile. 
 
 J'ai aussi mis le code en anglais pour un aspect plus professionnel.
 
@@ -70,8 +70,13 @@ le temps entre l'effacement et le dessin créait un clignotement désagréable p
 
 
 pour régler ce bug, j'ai effacé l'ecran une seule fois avant le début de la partie, et a chaque nouvelle image : 
-  * le nouveau dessin est écrit par-dessus l'ancien (comme toutes les images font exactement la même taille, rien ne dépasse) et tout le plateau est envoyé à l'écran d'un seul coup.
+  * le nouveau dessin est écrit par dessus l'ancien (comme toutes les images font exactement la même taille, rien ne dépasse) et tout le plateau est envoyé à l'écran d'un seul coup.
 
+### Changement de couleurs 
+
+Ca a bien marché pour le background mais quand j'essayais pour le serpent et la nourriture dans la boucle dans draw, les couleurs étaient noires pour tout sauf le fond. Et suite à ces changements le jeu s'arrêtait au bout d'un certain temps donc je suis revenue à ma version précédente en laissant uniquement la couleur de fond.
+
+Puis après je me suis rendue compte que c'était juste le terminal vscode qui n'affiche pas bien les couleurs car quand j'exécutais dans le terminal windows les couleurs étaient correctement affichées.
 
 
 ## Améliorations 
@@ -83,4 +88,8 @@ J'ai rajouté une fonction bool dans menu.cpp du même type que celle pour le ta
 ### Couleurs
 j'ai tenté de rendre le jeu un plus sympa visuellement en y ajoutant des couleurs grâce aux exemples sur le github pour tout ce qui est terminal_ctrl.
 
-Ca a bien marché pour le background mais quand j'essayaispour le serpent et la nourriture dans la boucle dans draw, les couleurs étaient noires pour le snake et la nourriture. Et suite à ces changements le jeu s'arrêtait au bout d'un certain temps donc je suis revenue à ma version précédente en laissant uniquement la couleur de fond.
+le code couleur est : 
+- rouge pour la nourriture
+- bleu pour le plateau
+- vert pour le serpent
+- blanc pour les murs
