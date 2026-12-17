@@ -11,30 +11,72 @@
 
 
 using terminal_ctrl::KeyCode;
-bool key_to_direction(KeyCode key, Direction& direction)//pour que zqsd marchent aussi
+bool key_to_direction(KeyCode key, Controls controls, Direction& direction)
 {
+    if (controls == Controls::Arrows )// pour les flèches
+    {
     switch (key)
     {
     case KeyCode::KEY_UP:
-    case KeyCode::KEY_z:
         direction = Direction::Up;
         return true;
     case KeyCode::KEY_DOWN:
-    case KeyCode::KEY_s:
         direction = Direction::Down;
         return true;
     case KeyCode::KEY_LEFT:
-    case KeyCode::KEY_q:
         direction = Direction::Left;
         return true;
     case KeyCode::KEY_RIGHT:
-    case KeyCode::KEY_d:
         direction = Direction::Right;
         return true;
     default:
         return false;
     }
+    }
+    else if (controls == Controls::Zqsd)// pour azerty
+    {
+        switch (key)
+        {
+        case KeyCode::KEY_z:
+            direction = Direction::Up;
+            return true;
+        case KeyCode::KEY_s:
+            direction = Direction::Down;
+            return true;
+        case KeyCode::KEY_q:
+            direction = Direction::Left;
+            return true;
+        case KeyCode::KEY_d:
+            direction = Direction::Right;
+            return true;
+        default:
+            return false;
+        }
+    }
+    else if (controls == Controls::Wasd)//pour qwerty
+    {
+        switch (key)
+        {
+        case KeyCode::KEY_w:
+            direction = Direction::Up;
+            return true;
+        case KeyCode::KEY_s:
+            direction = Direction::Down;
+            return true;
+        case KeyCode::KEY_a:
+            direction = Direction::Left;
+            return true;
+        case KeyCode::KEY_d:
+            direction = Direction::Right;
+            return true;
+        default:
+            return false;
+        }
+    }
+    
+    
 }
+
 
 int main()
 {
@@ -47,7 +89,11 @@ int main()
 
     BoardSize size {};
     bool running {choose_board_size(size)};
-
+    Controls controls {Controls::Arrows};
+    if (running)
+    {
+        running = choose_controls(controls);
+    }
     if (running)
     {
         Game game {size.width, size.height};
@@ -64,7 +110,7 @@ int main()
                 else if (!direction_taken)
                 {
                     Direction new_direction {Direction::Right};
-                    if (key_to_direction(*key, new_direction))
+                    if (key_to_direction(*key, controls, new_direction))
                     {
                         change_direction(game.snake, new_direction);
                         direction_taken = true;

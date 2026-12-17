@@ -13,5 +13,7 @@ enum class Controls
 {
     Arrows,
     Zqsd,
-    Wasd,//qwerty
+    Wasd,
 };
+
+bool choose_controls(Controls& controls);
