@@ -5,12 +5,10 @@
 void draw(Game const& game)
 {
     terminal_ctrl::ColorCode const background_color {terminal_ctrl::ColorCode::LIGHTBLUE};
-    terminal_ctrl::ColorCode const snake_color {terminal_ctrl::ColorCode::LIGHTGREEN};
     terminal_ctrl::set_cursor_position(1, 1);//pour pas de clignotement
     for (int y {0}; y < game.board.height; ++y)
     {
         terminal_ctrl::set_background_color(background_color);
-        terminal_ctrl::set_text_color(snake_color);
         for (int x {0}; x < game.board.width; ++x)
         {
             Position const position {x, y};
