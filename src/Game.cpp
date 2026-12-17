@@ -15,7 +15,7 @@ void spawn_food(Game& game)
     {
         new_food.x = std::rand() % game.board.width;
         new_food.y = std::rand() % game.board.height;
-    } while (game.board.is_wall(new_food) || occupies(game.snake, new_food));
+    } while (game.board.is_wall(new_food) || occup(game.snake, new_food));
 
     game.food = new_food;
 }

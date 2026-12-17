@@ -79,7 +79,7 @@ void change_direction(Snake& snake, Direction new_direction)
     }
 }
 
-bool occupies(Snake const& snake, Position const& position)//verifier si serpent occupe déjà la case
+bool occup(Snake const& snake, Position const& position)//verifie si serpent occupe déjà la case
 {
     for (Position const& part : snake.body)
     {

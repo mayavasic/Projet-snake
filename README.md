@@ -4,7 +4,7 @@
 ## Lancement du jeu 
 
 Personnellement je préfère lancer le jeu avec "start snake.exe" pour que ça ouvre une nouvelle fenêtre 
-plutôt que ça reste dans la console car ce n'est pas teès agtéable surtout si la taille du plateau est plus grande que la hauteur de la console
+plutôt que de rester dans la console car ce n'est pas teès agtéable surtout si la taille du plateau est plus grande que la hauteur de la console
 ## Commandes
 
 Il y a le choix entre les flèches, ZQSD pour les personnes qui sont en AZERTY et WASD pour celles qui sont en QWERTY.
@@ -61,7 +61,7 @@ A chaque fois, on vérfie d'abord si la prochaine case est un mur puis après si
 ## Problèmes / Solutions
 
 ### Conflit avec Avast
-Tout d'abord, après la création de mes fichiers quand j'ai voulue tester mes codes j'avais un blocage pendnat quelques jours avec Avast, qui considérait le dossier de mon projet comme non sûr et m'a conduit à créer une exception pour pouvoir continuer.
+Tout d'abord, après la création de mes fichiers quand j'ai voulue tester mes codes j'avais un blocage avec Avast, qui considérait le dossier de mon projet comme non sûr et m'a conduit à créer une exception pour pouvoir continuer.
 
 ### Le plateau qui clignote 
 Au départ, le jeu effaçait tout l'écran puis redessinait le terrain. 
@@ -72,9 +72,15 @@ le temps entre l'effacement et le dessin créait un clignotement désagréable p
 pour régler ce bug, j'ai effacé l'ecran une seule fois avant le début de la partie, et a chaque nouvelle image : 
   * le nouveau dessin est écrit par-dessus l'ancien (comme toutes les images font exactement la même taille, rien ne dépasse) et tout le plateau est envoyé à l'écran d'un seul coup.
 
+
+
 ## Améliorations 
  
 ### Commandes personnalisées
 
 J'ai rajouté une fonction bool dans menu.cpp du même type que celle pour le taille du tableau et une classe controls dans le hpp puis changer la fonction key_to_direction dans le main en définissant les directions pour les 3 set de commandes. 
 
+### Couleurs
+j'ai tenté de rendre le jeu un plus sympa visuellement en y ajoutant des couleurs grâce aux exemples sur le github pour tout ce qui est terminal_ctrl.
+
+Ca a bien marché pour le background mais quand j'essayaispour le serpent et la nourriture dans la boucle dans draw, les couleurs étaient noires pour le snake et la nourriture. Et suite à ces changements le jeu s'arrêtait au bout d'un certain temps donc je suis revenue à ma version précédente en laissant uniquement la couleur de fond.
