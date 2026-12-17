@@ -74,6 +74,7 @@ int main()
 
             update(game);
             draw(game);
+            std::this_thread::sleep_for(std::chrono::milliseconds(150));//vitesse en fonction taille plateau
             
         }
 
