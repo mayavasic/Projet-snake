@@ -45,7 +45,7 @@ void move_snake(Snake& snake, bool grow)//faire aggrandir le seprent
     }
     for (std::size_t i {snake.body.size() - 1}; i > 0; --i)
     {
-        snake.body[i] = snake.body[1 - i];
+        snake.body[i] = snake.body[i-1];
     }
     snake.body[0] = new_head;
 }
@@ -73,7 +73,7 @@ void change_direction(Snake& snake, Direction new_direction)
         || (snake.direction == Direction::Left && new_direction == Direction::Right)
         || (snake.direction == Direction::Right && new_direction == Direction::Left)};
 
-
+    if (!is_opposite)
     {
         snake.direction = new_direction;
     }

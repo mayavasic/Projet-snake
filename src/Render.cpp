@@ -4,7 +4,7 @@
 
 void draw(Game const& game)
 {
-    terminal_ctrl::set_cursor_position(1, 1);//pour pas de clignotement
+    terminal_ctrl::set_cursor_position(1, 1);//pour pas de clignotement dans terminal, on dessine tout le temps au meme endroit
     for (int y {0}; y < game.board.height; ++y)
     {
         for (int x {0}; x < game.board.width; ++x)

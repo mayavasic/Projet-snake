@@ -7,12 +7,12 @@ bool choose_board_size(BoardSize& size)
     terminal_ctrl::clear_screen();
     terminal_ctrl::set_cursor_position(1, 1);
 
-    std::cout << "Bienvenue sur le jeu du Snake\n";
+    std::cout << "Bienvenue sur le jeu Snake\n";
     std::cout << "Choisissez la taille du plateau :\n";
-    std::cout << "1. Petit (15x15)\n";
-    std::cout << "2. Moyen (20x20)\n";
-    std::cout << "3. Grand (30x20)\n";
-    std::cout << "(Echap pour quitter)" << std::endl;
+    std::cout << "1. Petit\n";
+    std::cout << "2. Moyen\n";
+    std::cout << "3. Grand\n";
+    std::cout << "(Echap pour quitter le jeu)" << std::endl;
 
     while (true)
     {

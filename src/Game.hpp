@@ -4,7 +4,7 @@
 #include "Snake.hpp"
 
 
-struct Game//on regroupe tout 
+struct Game//on regroupe tout pour lancer 
 {
     Board board;
     Snake snake;
